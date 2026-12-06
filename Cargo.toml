@@ -6,8 +6,8 @@ publish = false
 license = "MIT"
 
 [dependencies]
-open-arrow-access = { version = "0.21.9", features = ["crawl", "decompression-gzip", "format-warc", "service-warc", "service-pmc", "service-semantic-scholar", "service-arxiv", "service-bhl"] }
-open-arrow-sink = { version = "0.6.5", features = ["sink-lance"] }
+open-arrow-access = { git = "https://github.com/dentiny/open-arrow-access.git", rev = "6a32f72a092c82c069d1ac0cd61c35410d50937a", features = ["crawl", "decompression-gzip", "format-warc", "service-warc", "service-pmc", "service-semantic-scholar", "service-arxiv", "service-bhl"] }
+open-arrow-sink = { git = "https://github.com/dentiny/open-arrow-sink.git", rev = "39586b3857729d505e773ae02dd2d41a99f477c1", features = ["sink-lance"] }
 futures = "0.3"
 flate2 = "1"
 serde = { version = "1", features = ["derive"] }
